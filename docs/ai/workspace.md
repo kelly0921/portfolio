@@ -1,3 +1,7 @@
+# Current asset verification
+
+The follow-up [asset verification receipt](asset-check-followup.md) supersedes the earlier image-availability limitation: all 27 active local image references pass. The reported four-photo path defect was commented markup, not a rendered request. Application files remain unchanged.
+
 # Shared agent workspace: legacy portfolio
 
 Migration date: December 29, 2026. This is an archived MLH team portfolio, separate from Kelly's current personal site.
